@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lista de Espera VIP | Pré-lançamento exclusivo • Método 3pca — Irene Santos</title>
+  <style>
+    :root {
+      --bg-dark: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #e11d48;
+      --accent-hover: #be123c;
+      --success: #10b981;
+      --text-main: #f8fafc;
+      --text-muted: #cbd5e1;
+      --border: #334155;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #1e293b 0%, #0f172a 100%);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .container {
+      max-width: 480px;
+      width: 100%;
+      background-color: var(--card-bg);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--accent);
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(225, 29, 72, 0.15);
+      color: #fda4af;
+      border: 1px solid rgba(225, 29, 72, 0.4);
+      padding: 6px 14px;
+      border-radius: 50px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    h1 { font-size: 1.85rem; line-height: 1.25; margin-bottom: 12px; color: #ffffff; }
+    h1 span { color: #fda4af; }
+
+    .subtitle { font-size: 0.98rem; color: var(--text-muted); line-height: 1.6; margin-bottom: 24px; }
+
+    .beneficios {
+      background-color: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: left;
+      margin-bottom: 26px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .beneficios p { margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+    .beneficios p:last-child { margin-bottom: 0; }
+
+    .form-group { text-align: left; margin-bottom: 16px; }
+    label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: #e2e8f0; }
+
+    input {
+      width: 100%;
+      padding: 13px 14px;
+      background-color: var(--bg-dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: #ffffff;
+      font-size: 0.95rem;
+    }
+
+    input:focus { outline: none; border-color: var(--accent); }
+
+    .btn-submit {
+      width: 100%;
+      background-color: var(--accent);
+      color: #ffffff;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.2s;
+      margin-top: 6px;
+    }
+
+    .btn-submit:hover { background-color: var(--accent-hover); }
+    .btn-submit:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .msg-sucesso {
+      display: none;
+      background-color: rgba(16, 185, 129, 0.15);
+      border: 1px solid var(--success);
+      color: #6ee7b7;
+      padding: 18px;
+      border-radius: 10px;
+      margin-top: 10px;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .privacy-note { font-size: 0.78rem; color: #94a3b8; margin-top: 14px; }
+    footer { margin-top: 24px; font-size: 0.82rem; color: #64748b; text-align: center; }
+  </style>
+</head>
+<body>
+
+  <main class="container">
+    <span class="badge">Em Breve • Novo Lançamento</span>
+    <h1>Novo Livro do Método <span>3PCA</span></h1>
+    <p class="subtitle">
+    Uma nova obra escrita para mulheres que buscam sabedoria, estrutura e direção prática no dia a dia. Entre na lista VIP para descobrir o título em primeira mão e garantir condição especial de lançamento.</p>
+    <div class="beneficios">
+      <p>✨ Acesso antecipado aos bastidores e capítulos prévios</p>
+      <p>🎁 Condição especial de pré-lançamento para a lista VIP</p>
+      <p>📲 Aviso exclusivo no dia da abertura das vendas</p>
+    </div>
+
+    <form id="form-espera">
+      <div class="form-group">
+        <label for="nome">Seu Nome</label>
+        <input type="text" id="nome" placeholder="Como gostaria de ser chamada?" required>
+      </div>
+
+      <div class="form-group">
+        <label for="whatsapp">Seu WhatsApp (com DDD)</label>
+        <input type="tel" id="whatsapp" placeholder="(00) 00000-0000" required>
+      </div>
+
+      <button type="submit" id="btn-enviar" class="btn-submit">Entrar na Lista de Espera VIP</button>
+    </form>
+
+    <div id="msg-sucesso" class="msg-sucesso">
+      🎉 <strong>Inscrição confirmada!</strong><br>
+      Você já está na Lista VIP de lançamento. Avisarei você em primeira mão assim que o livro estiver disponível!
+    </div>
+
+    <p class="privacy-note">🔒 Seus dados estão seguros e serão usados apenas para avisos sobre o livro.</p>
+  </main>
+
+  <footer>
+    © 2026 Irene Santos • Método 3PCA
+  </footer>
+
+  <script>
+    const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbznBu1ukHJRne571gGT5oXM0pDO6uT6q4ly4gKju-2mafotVLNBoZtZVw8PR2FoURdiKg/exec";
+
+    document.getElementById('form-espera').addEventListener('submit', function(e) {
+      e.preventDefault();
+      
+      const btn = document.getElementById('btn-enviar');
+      const form = document.getElementById('form-espera');
+      const msgSucesso = document.getElementById('msg-sucesso');
+      
+      btn.disabled = true;
+      btn.textContent = "Salvando sua vaga...";
+
+      const dados = {
+        nome: document.getElementById('nome').value.trim(),
+        whatsapp: document.getElementById('whatsapp').value.trim()
+      };
+
+      fetch(SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(dados)
+      })
+      .then(() => {
+        form.style.display = 'none';
+        msgSucesso.style.display = 'block';
+      })
+      .catch(() => {
+        alert("Ocorreu um erro ao enviar. Tente novamente.");
+        btn.disabled = false;
+        btn.textContent = "Entrar na Lista de Espera VIP";
+      });
+    });
+  </script>
+
+</body>
+</html>
